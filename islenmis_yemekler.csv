@@ -1,0 +1,93 @@
+Yemek,Porsiyon,Kalori,Gram,Kategori,Kalori_Yogunlugu,Kategori_Kod
+Adana Kebabı,1 porsiyon (200 g),450,200.0,Diğer,2.25,0
+İskender Kebabı,1 porsiyon (350 g),650,350.0,Diğer,1.8571428571428572,0
+Döner,1 porsiyon (250 g),480,250.0,Kebap ve Et Yemekleri,1.92,2
+Lahmacun,1 adet (150 g),350,150.0,Hamur İşleri,2.3333333333333335,1
+Pide,1 adet (250 g),550,250.0,Hamur İşleri,2.2,1
+Tavuk Şiş,1 porsiyon (200 g),350,200.0,Kebap ve Et Yemekleri,1.75,2
+Kuzu Şiş,1 porsiyon (200 g),420,200.0,Kebap ve Et Yemekleri,2.1,2
+Köfte,1 porsiyon (150 g),320,150.0,Kebap ve Et Yemekleri,2.1333333333333333,2
+İçli Köfte,1 adet (80 g),180,80.0,Kebap ve Et Yemekleri,2.25,2
+Mantı,1 porsiyon (200 g),380,200.0,Hamur İşleri,1.9,1
+Karnıyarık,1 porsiyon (250 g),420,250.0,Sebze Yemekleri,1.68,5
+İmam Bayıldı,1 porsiyon (200 g),280,200.0,Diğer,1.4,0
+Dolma,1 porsiyon (250 g),350,250.0,Zeytinyağlılar,1.4,7
+Sarma,1 porsiyon (200 g),300,200.0,Zeytinyağlılar,1.5,7
+Mücver,1 porsiyon (150 g),250,150.0,Sebze Yemekleri,1.6666666666666667,5
+Menemen,1 porsiyon (250 g),280,250.0,Sebze Yemekleri,1.12,5
+Çılbır,1 porsiyon (200 g),250,200.0,Sebze Yemekleri,1.25,5
+Börek,1 dilim (150 g),400,150.0,Hamur İşleri,2.6666666666666665,1
+Su Böreği,1 dilim (180 g),420,180.0,Diğer,2.3333333333333335,0
+Sigara Böreği,1 adet (50 g),180,50.0,Diğer,3.6,0
+Poğaça,1 adet (80 g),280,80.0,Hamur İşleri,3.5,1
+Simit,1 adet (120 g),350,120.0,Hamur İşleri,2.9166666666666665,1
+Baklava,1 dilim (80 g),320,80.0,Tatlılar,4.0,6
+Kadayıf,1 porsiyon (150 g),400,150.0,Tatlılar,2.6666666666666665,6
+Künefe,1 porsiyon (200 g),450,200.0,Tatlılar,2.25,6
+Sütlaç,1 kase (200 g),240,200.0,Tatlılar,1.2,6
+Kazandibi,1 dilim (150 g),280,150.0,Diğer,1.8666666666666667,0
+Tavuk Göğsü,1 dilim (150 g),250,150.0,Kebap ve Et Yemekleri,1.6666666666666667,2
+Aşure,1 kase (250 g),350,250.0,Diğer,1.4,0
+Mercimek Çorbası,1 kase (250 g),180,250.0,Çorbalar,0.72,8
+Ezogelin Çorbası,1 kase (250 g),190,250.0,Çorbalar,0.76,8
+Tarhana Çorbası,1 kase (250 g),200,250.0,Çorbalar,0.8,8
+Domates Çorbası,1 kase (250 g),150,250.0,Çorbalar,0.6,8
+Yoğurt Çorbası,1 kase (250 g),160,250.0,Çorbalar,0.64,8
+Pilav,1 porsiyon (200 g),320,200.0,Pilav ve Tahıllar,1.6,4
+Bulgur Pilavı,1 porsiyon (200 g),280,200.0,Pilav ve Tahıllar,1.4,4
+Pirzola,1 porsiyon (250 g),500,250.0,Kebap ve Et Yemekleri,2.0,2
+Tantuni,1 porsiyon (250 g),420,250.0,Kebap ve Et Yemekleri,1.68,2
+Çiğ Köfte,1 porsiyon (150 g),250,150.0,Kebap ve Et Yemekleri,1.6666666666666667,2
+Humus,1 porsiyon (150 g),350,150.0,Meze ve Salatalar,2.3333333333333335,3
+Piyaz,1 porsiyon (200 g),250,200.0,Meze ve Salatalar,1.25,3
+Cacık,1 kase (200 g),120,200.0,Meze ve Salatalar,0.6,3
+Haydari,1 kase (150 g),180,150.0,Meze ve Salatalar,1.2,3
+Ezme,1 porsiyon (150 g),120,150.0,Meze ve Salatalar,0.8,3
+Patlıcan Salatası,1 porsiyon (150 g),160,150.0,Sebze Yemekleri,1.0666666666666667,5
+Rus Salatası,1 porsiyon (150 g),220,150.0,Meze ve Salatalar,1.4666666666666666,3
+Muhallebi,1 kase (200 g),200,200.0,Tatlılar,1.0,6
+Güllaç,1 porsiyon (200 g),250,200.0,Tatlılar,1.25,6
+Şekerpare,1 adet (50 g),200,50.0,Tatlılar,4.0,6
+Tulumba,1 adet (40 g),180,40.0,Tatlılar,4.5,6
+Lokma,1 adet (30 g),120,30.0,Tatlılar,4.0,6
+Sütlü Nuriye,1 dilim (80 g),280,80.0,Diğer,3.5,0
+Fıstıklı Baklava,1 dilim (80 g),350,80.0,Tatlılar,4.375,6
+Cevizli Baklava,1 dilim (80 g),330,80.0,Tatlılar,4.125,6
+Kuru Baklava,1 dilim (80 g),300,80.0,Tatlılar,3.75,6
+Şöbiyet,1 adet (60 g),250,60.0,Kebap ve Et Yemekleri,4.166666666666667,2
+Bülbül Yuvası,1 adet (50 g),220,50.0,Diğer,4.4,0
+Sarıyer Böreği,1 dilim (150 g),380,150.0,Diğer,2.533333333333333,0
+Talaş Böreği,1 dilim (150 g),350,150.0,Diğer,2.3333333333333335,0
+Paçanga Böreği,1 dilim (150 g),400,150.0,Diğer,2.6666666666666665,0
+Kola Böreği,1 adet (100 g),280,100.0,Diğer,2.8,0
+Çikolatalı Pasta,1 dilim (120 g),400,120.0,Tatlılar,3.3333333333333335,6
+Tiramisu,1 porsiyon (150 g),350,150.0,Diğer,2.3333333333333335,0
+Cheesecake,1 dilim (120 g),380,120.0,Tatlılar,3.1666666666666665,6
+Kek,1 dilim (100 g),300,100.0,Tatlılar,3.0,6
+Kurabiye,1 adet (30 g),150,30.0,Tatlılar,5.0,6
+Un Kurabiyesi,1 adet (30 g),140,30.0,Tatlılar,4.666666666666667,6
+Yağlı Kurabiye,1 adet (30 g),160,30.0,Tatlılar,5.333333333333333,6
+Kayseri Mantısı,1 porsiyon (200 g),400,200.0,Hamur İşleri,2.0,1
+Trabzon Pidesi,1 adet (300 g),600,300.0,Hamur İşleri,2.0,1
+Karadeniz Pidesi,1 adet (300 g),580,300.0,Hamur İşleri,1.9333333333333333,1
+Kars Kaşarlı Pide,1 adet (300 g),620,300.0,Hamur İşleri,2.066666666666667,1
+Sucuklu Yumurta,1 porsiyon (200 g),350,200.0,Diğer,1.75,0
+Pastırmalı Yumurta,1 porsiyon (200 g),380,200.0,Diğer,1.9,0
+Kuşbaşılı Pide,1 adet (300 g),560,300.0,Hamur İşleri,1.8666666666666667,1
+Kıymalı Pide,1 adet (300 g),540,300.0,Hamur İşleri,1.8,1
+Ispanaklı Pide,1 adet (300 g),500,300.0,Hamur İşleri,1.6666666666666667,1
+Kavurma,1 porsiyon (200 g),450,200.0,Kebap ve Et Yemekleri,2.25,2
+Türlü,1 porsiyon (250 g),280,250.0,Sebze Yemekleri,1.12,5
+Zeytinyağlı Fasulye,1 porsiyon (200 g),250,200.0,Zeytinyağlılar,1.25,7
+Zeytinyağlı Enginar,1 porsiyon (200 g),220,200.0,Zeytinyağlılar,1.1,7
+Zeytinyağlı Yaprak Sarma,1 porsiyon (200 g),280,200.0,Zeytinyağlılar,1.4,7
+Barbunya Pilaki,1 porsiyon (200 g),260,200.0,Zeytinyağlılar,1.3,7
+Nohut Yemeği,1 porsiyon (200 g),280,200.0,Diğer,1.4,0
+Kuru Fasulye,1 porsiyon (200 g),300,200.0,Zeytinyağlılar,1.5,7
+Etli Kuru Fasulye,1 porsiyon (250 g),400,250.0,Kebap ve Et Yemekleri,1.6,2
+Ayran,1 bardak (200 ml),60,200.0,İçecekler,0.3,9
+Şalgam,1 bardak (200 ml),80,200.0,İçecekler,0.4,9
+Boza,1 bardak (200 ml),150,200.0,İçecekler,0.75,9
+Sahlep,1 bardak (200 ml),180,200.0,İçecekler,0.9,9
+Türk Kahvesi,1 fincan (50 ml),20,50.0,İçecekler,0.4,9
+Çay,1 bardak (200 ml),2,200.0,İçecekler,0.01,9

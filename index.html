@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>🍲 Türk Mutfağı Kalori Hesaplayıcı</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.8.1/font/bootstrap-icons.css"
+    />
+    <style>
+      body {
+        background: linear-gradient(135deg, #e74c3c 0%, #c0392b 100%);
+        min-height: 100vh;
+        padding: 20px;
+      }
+      .container {
+        max-width: 800px;
+        margin: 0 auto;
+      }
+      .card {
+        border-radius: 20px;
+        box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+        border: none;
+        overflow: hidden;
+      }
+      .card-header {
+        background: linear-gradient(135deg, #f39c12 0%, #e74c3c 100%);
+        color: white;
+        padding: 30px;
+        text-align: center;
+      }
+      .card-body {
+        padding: 30px;
+      }
+      .btn-primary {
+        background: linear-gradient(135deg, #f39c12 0%, #e74c3c 100%);
+        border: none;
+        padding: 12px 40px;
+        font-size: 18px;
+        font-weight: bold;
+        border-radius: 50px;
+        width: 100%;
+        transition: transform 0.2s;
+        color: white;
+      }
+      .btn-primary:hover {
+        transform: scale(1.02);
+        background: linear-gradient(135deg, #f39c12 0%, #c0392b 100%);
+        color: white;
+      }
+      .form-control,
+      .form-select {
+        border-radius: 12px;
+        border: 2px solid #e0e0e0;
+        padding: 12px;
+      }
+      .form-control:focus,
+      .form-select:focus {
+        border-color: #e74c3c;
+        box-shadow: 0 0 0 0.2rem rgba(231, 76, 60, 0.25);
+      }
+      .food-card {
+        background: #f8f9fa;
+        border-radius: 12px;
+        padding: 12px 15px;
+        margin-bottom: 8px;
+        cursor: pointer;
+        transition: all 0.2s;
+        border-left: 4px solid #e74c3c;
+      }
+      .food-card:hover {
+        background: #e9ecef;
+        transform: translateX(5px);
+      }
+      .search-box {
+        position: relative;
+      }
+      .search-results {
+        position: absolute;
+        width: 100%;
+        max-height: 300px;
+        overflow-y: auto;
+        background: white;
+        border-radius: 12px;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+        z-index: 1000;
+        display: none;
+      }
+      .search-results .food-card {
+        border-left-color: #f39c12;
+        margin-bottom: 0;
+        border-radius: 0;
+      }
+      .search-results .food-card:first-child {
+        border-radius: 12px 12px 0 0;
+      }
+      .search-results .food-card:last-child {
+        border-radius: 0 0 12px 12px;
+      }
+      .badge-category {
+        font-size: 10px;
+        padding: 4px 8px;
+        border-radius: 20px;
+      }
+      .random-foods {
+        max-height: 250px;
+        overflow-y: auto;
+      }
+      .random-foods .food-card {
+        border-left-color: #28a745;
+      }
+      ::-webkit-scrollbar {
+        width: 6px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #f1f1f1;
+        border-radius: 10px;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #888;
+        border-radius: 10px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #555;
+      }
+      .flag-icon {
+        font-size: 24px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="card">
+        <div class="card-header">
+          <div class="flag-icon">🇹🇷</div>
+          <h1 class="mb-0">🍲 Türk Mutfağı Kalori Hesaplayıcı</h1>
+          <p class="mb-0 mt-2">
+            Türk yemeklerinin kalorisini kolayca hesaplayın
+          </p>
+        </div>
+        <div class="card-body">
+          <form action="/tahmin" method="POST" id="tahminForm">
+            <div class="mb-4">
+              <label class="form-label fw-bold">
+                <i class="bi bi-search"></i> Yemek Adı
+              </label>
+              <div class="search-box">
+                <input
+                  type="text"
+                  class="form-control"
+                  id="yemekArama"
+                  name="yemek_adi"
+                  placeholder="Örn: İskender, Lahmacun, Baklava..."
+                  required
+                  autocomplete="off"
+                />
+                <div class="search-results" id="aramaSonuclari"></div>
+              </div>
+              <small class="text-muted"
+                >Türkçe yazmaya başlayın, öneriler gelecektir.</small
+              >
+            </div>
+
+            <div class="mb-4">
+              <label class="form-label fw-bold">
+                <i class="bi bi-weight-scale"></i> Porsiyon Miktarı (gram)
+              </label>
+              <input
+                type="number"
+                class="form-control"
+                name="porsiyon_gram"
+                placeholder="Örn: 200"
+                required
+                step="1"
+                min="1"
+                value="100"
+              />
+              <small class="text-muted"
+                >Standart porsiyon genelde 100-300 gram arasıdır.</small
+              >
+            </div>
+
+            <button type="submit" class="btn-primary">
+              <i class="bi bi-calculator"></i> Kalori Hesapla
+            </button>
+          </form>
+
+          <hr class="my-4" />
+
+          <div class="row">
+            <div class="col-md-6">
+              <h5><i class="bi bi-clock-history"></i> Popüler Yemekler</h5>
+              <div class="random-foods">
+                {% for yemek in random_foods %}
+                <div
+                  class="food-card"
+                  onclick="selectFood('{{ yemek.Yemek }}')"
+                >
+                  <div
+                    class="d-flex justify-content-between align-items-center"
+                  >
+                    <span>{{ yemek.Yemek }}</span>
+                    <span class="badge bg-danger">{{ yemek.Kalori }} kcal</span>
+                  </div>
+                  <small class="text-muted">{{ yemek.Porsiyon }}</small>
+                </div>
+                {% endfor %}
+              </div>
+            </div>
+            <div class="col-md-6">
+              <h5><i class="bi bi-info-circle"></i> Nasıl Çalışır?</h5>
+              <div class="bg-light p-3 rounded">
+                <p><strong>1.</strong> Yemek adını yazmaya başlayın</p>
+                <p>
+                  <strong>2.</strong> Önerilerden seçin veya yazmaya devam edin
+                </p>
+                <p><strong>3.</strong> Porsiyon gramajını girin</p>
+                <p><strong>4.</strong> "Kalori Hesapla" butonuna tıklayın</p>
+                <p class="text-muted mb-0 mt-2">
+                  <i class="bi bi-robot"></i>
+                  6 farklı ML modeli ile tahmin yapılır
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="alert alert-info mt-4" role="alert">
+            <i class="bi bi-lightbulb"></i>
+            <strong>İpucu:</strong> Veritabanında 100+ Türk yemeği var. "Kebap",
+            "Börek", "Tatlı" gibi genel terimler deneyin.
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      const searchInput = document.getElementById("yemekArama");
+      const searchResults = document.getElementById("aramaSonuclari");
+      let searchTimeout;
+
+      function selectFood(foodName) {
+        searchInput.value = foodName;
+        searchResults.style.display = "none";
+      }
+
+      searchInput.addEventListener("input", function () {
+        clearTimeout(searchTimeout);
+        const query = this.value.trim();
+
+        if (query.length < 2) {
+          searchResults.style.display = "none";
+          return;
+        }
+
+        searchTimeout = setTimeout(() => {
+          fetch("/ara", {
+            method: "POST",
+            headers: {
+              "Content-Type": "application/x-www-form-urlencoded",
+            },
+            body: "q=" + encodeURIComponent(query),
+          })
+            .then((response) => response.json())
+            .then((data) => {
+              if (data.length === 0) {
+                searchResults.innerHTML =
+                  '<div class="p-3 text-muted">Sonuç bulunamadı</div>';
+              } else {
+                searchResults.innerHTML = data
+                  .map(
+                    (item) => `
+                            <div class="food-card" onclick="selectFood('${item.Yemek.replace(/'/g, "\\'")}')">
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span>${item.Yemek}</span>
+                                    <span class="badge bg-danger">${item.Kalori} kcal</span>
+                                </div>
+                                <small class="text-muted">${item.Porsiyon}</small>
+                            </div>
+                        `,
+                  )
+                  .join("");
+              }
+              searchResults.style.display = "block";
+            });
+        }, 300);
+      });
+
+      document.addEventListener("click", function (e) {
+        if (!e.target.closest(".search-box")) {
+          searchResults.style.display = "none";
+        }
+      });
+    </script>
+  </body>
+</html>

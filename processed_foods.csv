@@ -1,0 +1,557 @@
+Food,Serving,Calories,Grams,Category,Calorie_Density,Category_Encoded
+Artichoke,1 artichoke (128 g),60.0,128.0,Other,0.46875,7
+Arugula,1 leaf (2 g),1.0,2.0,Other,0.5,7
+Asparagus,1 spear (12 g),2.0,12.0,Other,0.16666666666666666,7
+Aubergine,1 aubergine (458 g),115.0,458.0,Other,0.25109170305676853,7
+Beetroot,1 beet (82 g),35.0,82.0,Other,0.4268292682926829,7
+Bell Pepper,1 pepper (73 g),15.0,73.0,Vegetable,0.2054794520547945,10
+Black Olives,1 olive (2.7 g),2.0,7.0,Other,0.2857142857142857,7
+Broccoli,1 bunch (608 g),207.0,608.0,Vegetable,0.3404605263157895,10
+Brussels Sprouts,1 sprout (19 g),8.0,19.0,Other,0.42105263157894735,7
+Cabbage,1 head (908 g),227.0,908.0,Other,0.25,7
+Capsicum,1 pepper (45 g),12.0,45.0,Other,0.26666666666666666,7
+Carrot,1 carrot (61 g),25.0,61.0,Vegetable,0.4098360655737705,10
+Cauliflower,1 floweret (13 g),3.0,13.0,Other,0.23076923076923078,7
+Celery,1 stalk (40 g),6.0,40.0,Other,0.15,7
+Chard,1 leaf (48 g),9.0,48.0,Other,0.1875,7
+Cherry Tomato,1 cherry tomato (20 g),20.0,20.0,Vegetable,1.0,10
+Chicory,1 head (53 g),38.0,53.0,Other,0.7169811320754716,7
+Chinese Cabbage,1 head (840 g),134.0,840.0,Other,0.1595238095238095,7
+Corn,1 cup (154 g),562.0,154.0,Other,3.6493506493506493,7
+Courgette,1 courgette (196 g),33.0,196.0,Other,0.1683673469387755,7
+Creamed Spinach,1 cup (200 g),148.0,200.0,Vegetable,0.74,10
+Cucumber,1 cucumber (410 g),66.0,410.0,Vegetable,0.16097560975609757,10
+Eggplant,1 eggplant (458 g),115.0,458.0,Other,0.25109170305676853,7
+Endive,1 head (513 g),87.0,513.0,Other,0.1695906432748538,7
+Fennel,1 bulb (234 g),73.0,234.0,Other,0.31196581196581197,7
+Garlic,1 clove (3 g),4.0,3.0,Other,1.3333333333333333,7
+Gherkin,1 gherkin (65 g),9.0,65.0,Other,0.13846153846153847,7
+Gourd,1 gourd (771 g),108.0,771.0,Other,0.14007782101167315,7
+Green Beans,1 cup (110 g),34.0,110.0,Other,0.3090909090909091,7
+Green Olives,1 olive (2.7 g),2.0,7.0,Other,0.2857142857142857,7
+Green Onion,1 green onion (15 g),5.0,15.0,Vegetable,0.3333333333333333,10
+Horseradish,1 tbsp (15 g),7.0,15.0,Other,0.4666666666666667,7
+Kohlrabi,1 kohlrabi (400 g),108.0,400.0,Other,0.27,7
+Kumara,1 kumara (130 g),112.0,130.0,Other,0.8615384615384616,7
+Leek,1 leek (89 g),54.0,89.0,Other,0.6067415730337079,7
+Lettuce,1 head (600 g),90.0,600.0,Other,0.15,7
+Mushrooms,1 mushroom (5.4 g),1.0,4.0,Other,0.25,7
+Nori,1 sheet (2.6 g),1.0,6.0,Other,0.16666666666666666,7
+Okra,1 pod (12 g),4.0,12.0,Other,0.3333333333333333,7
+Olives,1 olive (2.7 g),2.0,7.0,Other,0.2857142857142857,7
+Onion,1 onion (85 g),34.0,85.0,Vegetable,0.4,10
+Parsnips,1 parsnip (170 g),128.0,170.0,Other,0.7529411764705882,7
+Peas,1 cup (98 g),79.0,98.0,Other,0.8061224489795918,7
+Pepper,1 pepper (75 g),20.0,75.0,Vegetable,0.26666666666666666,10
+Potato,1 potato (213 g),164.0,213.0,Other,0.7699530516431925,7
+Pumpkin,1 pumpkin (196 g),51.0,196.0,Other,0.2602040816326531,7
+Radishes,1 radish (4.5 g),1.0,5.0,Other,0.2,7
+Red Cabbage,1 leaf (22 g),7.0,22.0,Other,0.3181818181818182,7
+Rutabaga,1 rutabaga (386 g),147.0,386.0,Other,0.38082901554404147,7
+Shallots,1 shallot (25 g),18.0,25.0,Other,0.72,7
+Spinach,1 bunch (340 g),78.0,340.0,Vegetable,0.22941176470588234,10
+Squash,1 squash (196 g),88.0,196.0,Other,0.4489795918367347,7
+Sweet Potato,1 potato (130 g),112.0,130.0,Other,0.8615384615384616,7
+Tomato,1 tomato (111 g),20.0,111.0,Vegetable,0.18018018018018017,10
+Turnip Greens,1 turnip green (170 g),34.0,170.0,Other,0.2,7
+Turnips,1 turnip (122 g),34.0,122.0,Other,0.2786885245901639,7
+Wasabi,1 root (169 g),184.0,169.0,Other,1.0887573964497042,7
+Winter Squash,1 squash (431 g),147.0,431.0,Other,0.34106728538283065,7
+Zucchini,1 zucchini (196 g),33.0,196.0,Other,0.1683673469387755,7
+Acai,1 oz. (28.35 g),20.0,35.0,Other,0.5714285714285714,7
+Apple,1 apple (182 g),95.0,182.0,Fruit,0.521978021978022,3
+Applesauce,1 cup (246 g),167.0,246.0,Fruit,0.6788617886178862,3
+Apricot,1 apricot (35 g),17.0,35.0,Other,0.4857142857142857,7
+Avocado,1 avocado (200 g),320.0,200.0,Other,1.6,7
+Banana,1 banana (125 g),111.0,125.0,Fruit,0.888,3
+Blackberries,1 cup (144 g),62.0,144.0,Other,0.4305555555555556,7
+Blood Oranges,1 serving (140 g),70.0,140.0,Fruit,0.5,3
+Blueberries,1 cup (148 g),84.0,148.0,Other,0.5675675675675675,7
+Cantaloupe,1 wedge (69 g),23.0,69.0,Other,0.3333333333333333,7
+Cherries,1 cherry (8 g),4.0,8.0,Other,0.5,7
+Clementine,1 clementine (74 g),35.0,74.0,Other,0.47297297297297297,7
+Cranberries,1 cup (100 g),46.0,100.0,Other,0.46,7
+Currants,1 cup (112 g),63.0,112.0,Other,0.5625,7
+Custard Apple,1 custard apple (135 g),136.0,135.0,Fruit,1.0074074074074073,3
+Dates,1 date (7.1 g),20.0,1.0,Other,20.0,7
+Figs,1 fig (50 g),37.0,50.0,Other,0.74,7
+Fruit salad,1 cup (249 g),125.0,249.0,Vegetable,0.5020080321285141,10
+Grapes,1 cup (151 g),104.0,151.0,Fruit,0.6887417218543046,3
+Greengage,1 fruit (5 g),2.0,5.0,Other,0.4,7
+Guava,1 guava (55 g),37.0,55.0,Other,0.6727272727272727,7
+Jackfruit,1 cup (151 g),143.0,151.0,Other,0.9470198675496688,7
+Jujube,1 oz. (28.35 g),22.0,35.0,Other,0.6285714285714286,7
+Kiwi,1 liwi (183 g),112.0,183.0,Other,0.6120218579234973,7
+Lemon,1 lemon (58 g),17.0,58.0,Other,0.29310344827586204,7
+Lime,1 lime (67 g),20.0,67.0,Other,0.29850746268656714,7
+Lychees,1 lychee (10 g),7.0,10.0,Other,0.7,7
+Mandarin Oranges,1 mandarin orange (88 g),47.0,88.0,Fruit,0.5340909090909091,3
+Mango,1 mango (336 g),202.0,336.0,Other,0.6011904761904762,7
+Minneola,1 minneola (109 g),70.0,109.0,Other,0.6422018348623854,7
+Mulberries,1 cup (140 g),60.0,140.0,Other,0.42857142857142855,7
+Nectarine,1 nectarine (150 g),66.0,150.0,Other,0.44,7
+Olives,1 olive (2.7 g),2.0,7.0,Other,0.2857142857142857,7
+Orange,1 orange (131 g),62.0,131.0,Fruit,0.4732824427480916,3
+Papaya,1 fruit (500 g),215.0,500.0,Other,0.43,7
+Passion Fruit,1 passoin fruit (18 g),17.0,18.0,Other,0.9444444444444444,7
+Peach,1 peach (150 g),59.0,150.0,Fruit,0.3933333333333333,3
+Pear,1 pear (178 g),101.0,178.0,Fruit,0.5674157303370787,3
+Persimmon,1 fruit (25 g),32.0,25.0,Other,1.28,7
+Physalis,1 berry (5 g),2.0,5.0,Other,0.4,7
+Pineapple,1 pineapple (905 g),453.0,905.0,Fruit,0.5005524861878453,3
+Plantains,1 plantain (179 g),218.0,179.0,Other,1.217877094972067,7
+Plum,1 plum (66 g),30.0,66.0,Other,0.45454545454545453,7
+Pomegranate,1 pomegranate (282 g),234.0,282.0,Other,0.8297872340425532,7
+Quince,1 quince (92 g),52.0,92.0,Other,0.5652173913043478,7
+Raisins,1 cup (145 g),434.0,145.0,Other,2.9931034482758623,7
+Rambutan,1 rambutan (9 g),7.0,9.0,Other,0.7777777777777778,7
+Raspberries,1 cup (123 g),64.0,123.0,Other,0.5203252032520326,7
+Rhubarb,1 stalk (51 g),11.0,51.0,Other,0.21568627450980393,7
+Starfruit,1 star fruit (91 g),28.0,91.0,Other,0.3076923076923077,7
+Strawberries,1 cup (152 g),49.0,152.0,Other,0.3223684210526316,7
+Tamarind,1 tamarind (2 g),5.0,2.0,Other,2.5,7
+Tangerine,1 tangerine (88 g),47.0,88.0,Other,0.5340909090909091,7
+Watermelon,1 wedge (286 g),86.0,286.0,Fruit,0.3006993006993007,3
+Baby Back Ribs,1 serving (139 g),360.0,139.0,Meat,2.5899280575539567,5
+Bacon and Eggs,1 serving (214 g),539.0,214.0,Meat,2.5186915887850465,5
+Baked Beans,1 cup (260 g),244.0,260.0,Other,0.9384615384615385,7
+BBQ Ribs,1 rib (141 g),360.0,141.0,Meat,2.5531914893617023,5
+Beef Stew,1 cup (196 g),186.0,196.0,Meat,0.9489795918367347,5
+Biryani,1 cup (275 g),484.0,275.0,Other,1.76,7
+Black Pudding,1 pudding (40 g),101.0,40.0,Dessert,2.525,1
+Black Rice,1/2 cup (100 g),323.0,100.0,Grain,3.23,4
+BLT,1 item (240 g),593.0,240.0,Other,2.470833333333333,7
+Brown Rice,1 cup (185 g),670.0,185.0,Grain,3.6216216216216215,4
+Burrito,1 burrito (200 g),326.0,200.0,Other,1.63,7
+Butter Chicken,1 tray (350 g),490.0,350.0,Meat,1.4,5
+California Roll,1 roll (35 g),33.0,35.0,Other,0.9428571428571428,7
+Chicken Caesar Salad,1 salad (309 g),392.0,309.0,Meat,1.2686084142394822,5
+Chicken Fried Steak,1 steak (280 g),423.0,280.0,Meat,1.5107142857142857,5
+Chicken Marsala,1 serving (2301 g),2209.0,2301.0,Meat,0.9600173837461973,5
+Chicken Parmesan,1 piece (227 g),250.0,227.0,Meat,1.1013215859030836,5
+Chicken Pot Pie,1 pie (302 g),673.0,302.0,Meat,2.228476821192053,5
+Chicken Tikka Masala,1 serving (241 g),195.0,241.0,Meat,0.8091286307053942,5
+Chili con Carne,1 cup (253 g),266.0,253.0,Soup,1.051383399209486,9
+Chimichanga,1 item (180 g),418.0,180.0,Other,2.3222222222222224,7
+Cobb Salad,1 serving (536 g),632.0,536.0,Vegetable,1.1791044776119404,10
+Collard Greens,1 cup (45 g),13.0,45.0,Other,0.28888888888888886,7
+Corn Dog,1 item (175 g),438.0,175.0,Other,2.5028571428571427,7
+Corned Beef Hash,1 can (213 g),349.0,213.0,Meat,1.6384976525821595,5
+Cottage Pie,1 pie (376 g),523.0,376.0,Dessert,1.3909574468085106,1
+Dal,1/2 cup (92 g),304.0,92.0,Other,3.3043478260869565,7
+Deviled Eggs,1/2 egg (31 g),62.0,31.0,Other,2.0,7
+Dim Sum,1 piece (19 g),37.0,19.0,Other,1.9473684210526316,7
+Dosa,1 serving (435 g),287.0,435.0,Other,0.6597701149425287,7
+Enchiladas,1 enchilada (192 g),323.0,192.0,Other,1.6822916666666667,7
+Fajita,1 serving (248 g),290.0,248.0,Other,1.1693548387096775,7
+Fish and Chips,1 serving (300 g),585.0,300.0,Seafood,1.95,8
+Fried Rice,1 serving (356 g),662.0,356.0,Grain,1.8595505617977528,4
+Fried Shrimp,1 shrimp (27 g),75.0,27.0,Seafood,2.7777777777777777,8
+Grilled Cheese Sandwich,1 sandwich (136 g),392.0,136.0,Dairy,2.8823529411764706,0
+Ham and Cheese Sandwich,1 sandwich (146 g),352.0,146.0,Meat,2.410958904109589,5
+Hummus,1 cup (246 g),435.0,246.0,Other,1.7682926829268293,7
+Jambalaya,1 cup (250 g),250.0,250.0,Other,1.0,7
+Kebab,1 kebab (360 g),774.0,360.0,Other,2.15,7
+Lasagne,1 serving (215 g),284.0,215.0,Other,1.3209302325581396,7
+Mac and Cheese,1 serving (189 g),699.0,189.0,Dairy,3.6984126984126986,0
+Macaroni and Cheese,1 serving (189 g),699.0,189.0,Dairy,3.6984126984126986,0
+Mashed Potatoes,1 cup (210 g),174.0,210.0,Other,0.8285714285714286,7
+Meat Pie,1 pie (120 g),290.0,120.0,Dessert,2.4166666666666665,1
+Meatloaf,1 loaf (284 g),721.0,284.0,Other,2.538732394366197,7
+Naan,1 bread (84 g),260.0,84.0,Other,3.0952380952380953,7
+Orange Chicken,1 serving (162 g),420.0,162.0,Meat,2.5925925925925926,5
+Pad Thai,1 cup (250 g),375.0,250.0,Other,1.5,7
+Paella,1/2 package (128 g),200.0,128.0,Other,1.5625,7
+Paratha,1 paratha (80 g),260.0,80.0,Other,3.25,7
+Pea Soup,1 cup (253 g),190.0,253.0,Soup,0.7509881422924901,9
+Peanut Butter Sandwich,1 sandwich (49 g),200.0,49.0,Dairy,4.081632653061225,0
+Peking Duck,1/2 duck (178 g),401.0,178.0,Other,2.252808988764045,7
+Philly Cheese Steak,1 sandwich (120 g),300.0,120.0,Meat,2.5,5
+Pizza,1 slice (102 g),272.0,102.0,Other,2.6666666666666665,7
+Pork Chop,1 chop (131 g),295.0,131.0,Meat,2.2519083969465647,5
+Potato Salad,1/3 cup (95 g),136.0,95.0,Vegetable,1.431578947368421,10
+Pulled Pork Sandwich,1 sandwich (261 g),551.0,261.0,Meat,2.111111111111111,5
+Ravioli,5 ravioli (66 g),134.0,66.0,Other,2.0303030303030303,7
+Reuben Sandwich,1 sandwich (308 g),641.0,308.0,Other,2.081168831168831,7
+Roast Beef,1 slice (21 g),23.0,21.0,Meat,1.0952380952380953,5
+Roast Dinner,1 slice (121 g),240.0,121.0,Other,1.9834710743801653,7
+Samosa,1 samosa (50 g),107.0,50.0,Other,2.14,7
+Sausage Roll,1 roll (103 g),361.0,103.0,Meat,3.504854368932039,5
+Sausage Rolls,1 roll (34 g),101.0,34.0,Meat,2.9705882352941178,5
+Shepherds Pie,1 pie (227 g),159.0,227.0,Dessert,0.7004405286343612,1
+Shrimp Cocktail,1 oz. (28 g),130.0,28.0,Seafood,4.642857142857143,8
+Sloppy Joe,1/2 cup (142 g),101.0,142.0,Other,0.7112676056338029,7
+Sloppy Joes,1 bun (258 g),397.0,258.0,Other,1.5387596899224807,7
+Spaghetti Bolognese,1 serving (283 g),374.0,283.0,Other,1.3215547703180213,7
+Spring Roll,1 roll (140 g),350.0,140.0,Other,2.5,7
+Spring Rolls,1 roll (140 g),350.0,140.0,Other,2.5,7
+Taco,1 taco (98 g),213.0,98.0,Other,2.173469387755102,7
+Tandoori Chicken,1 serving (175 g),198.0,175.0,Meat,1.1314285714285715,5
+Yorkshire Pudding,1 pudding (15 g),83.0,15.0,Dessert,5.533333333333333,1
+Amaranth,1 cup (193 g),716.0,193.0,Other,3.709844559585492,7
+Barley,1 cup (157 g),556.0,157.0,Other,3.5414012738853504,7
+Barley Groats,1 cup (31 g),31.0,31.0,Grain,1.0,4
+Brown Rice,1 cup (195 g),757.0,195.0,Grain,3.882051282051282,4
+Buckwheat,1 cup (170 g),583.0,170.0,Grain,3.429411764705882,4
+Buckwheat Groats,1 cup (164 g),567.0,164.0,Grain,3.457317073170732,4
+Corn Waffles,1 waffle (40 g),110.0,40.0,Other,2.75,7
+Cornmeal,1 cup (122 g),442.0,122.0,Other,3.622950819672131,7
+Cornstarch,1 cup (128 g),488.0,128.0,Other,3.8125,7
+Couscous,1 cup (173 g),650.0,173.0,Other,3.7572254335260116,7
+Cracker,1 cracker (7 g),35.0,7.0,Other,5.0,7
+Durum Wheat Semolina,1 tbsp (30 g),119.0,30.0,Grain,3.966666666666667,4
+Flaxseed,1 cup (168 g),897.0,168.0,Other,5.339285714285714,7
+Freekeh,1 cup (160 g),832.0,160.0,Other,5.2,7
+Gluten,1 oz. (28 g),104.0,28.0,Other,3.7142857142857144,7
+Grissini,1 grissini (5 g),20.0,5.0,Other,4.0,7
+Kamut,1 cup (186 g),627.0,186.0,Other,3.370967741935484,7
+Millet,1 cup (128 g),484.0,128.0,Other,3.78125,7
+Millet Flour,1 cup (140 g),521.0,140.0,Other,3.7214285714285715,7
+Millet Gruel,1 cup (174 g),80.0,174.0,Other,0.45977011494252873,7
+Oat Bran,1 cup (94 g),231.0,94.0,Grain,2.4574468085106385,4
+Pearl Barley,1 cup (157 g),553.0,157.0,Fruit,3.522292993630573,3
+Polenta,1 cup (150 g),549.0,150.0,Other,3.66,7
+Prawn Crackers,1 cracker (3 g),16.0,3.0,Other,5.333333333333333,7
+Pretzel Sticks,20 sticks (12 g),46.0,12.0,Other,3.8333333333333335,7
+Quinoa,1 cup (170 g),626.0,170.0,Other,3.6823529411764704,7
+Rusk,1 rusk (10 g),41.0,10.0,Other,4.1,7
+Rye Bran,1 cup (150 g),422.0,150.0,Other,2.8133333333333335,7
+Sago,1 oz. (28 g),99.0,28.0,Other,3.5357142857142856,7
+Savoury Biscuits,40 grams (40 g),139.0,40.0,Other,3.475,7
+Shortbread,1 cookie (19 g),95.0,19.0,Grain,5.0,4
+Spelt,1 cup (174 g),588.0,174.0,Other,3.3793103448275863,7
+Spelt Bran,1 cup (160 g),283.0,160.0,Other,1.76875,7
+Spelt Semolina,1 cup (167 g),601.0,167.0,Other,3.5988023952095807,7
+Sunflower Seeds,1 cup (140 g),818.0,140.0,Other,5.8428571428571425,7
+Tortilla,1 tortilla (197 g),467.0,197.0,Other,2.3705583756345177,7
+Tortilla Chips,20 chips (32 g),160.0,32.0,Other,5.0,7
+Wheat Bran,1 cup (58 g),125.0,58.0,Grain,2.1551724137931036,4
+Wheat Germ,1 cup (113 g),432.0,113.0,Grain,3.8230088495575223,4
+Wheat Gluten,1 tsp (3 g),10.0,3.0,Grain,3.3333333333333335,4
+Wheat Semolina,1 cup (167 g),601.0,167.0,Grain,3.5988023952095807,4
+Wheat Starch,1 cup (110 g),386.0,110.0,Grain,3.5090909090909093,4
+Whole Grain Wheat,1 cup (120 g),407.0,120.0,Grain,3.3916666666666666,4
+Wholegrain Oat,1 cup (80 g),300.0,80.0,Grain,3.75,4
+Almond Oil,1 tbsp (14 ml),123.0,12.88,Oil,9.549689440993788,6
+Apricot Kernel Oil,1 tbsp (14 ml),124.0,12.88,Oil,9.627329192546583,6
+Argan Oil,1 tbsp (14 ml),125.0,12.88,Oil,9.70496894409938,6
+Avocado Oil,1 tbsp (14 ml),120.0,12.88,Oil,9.316770186335404,6
+Babassu Oil,1 tbsp (14 ml),124.0,12.88,Oil,9.627329192546583,6
+Canola Oil,1 tbsp (14 ml),124.0,12.88,Oil,9.627329192546583,6
+Coconut Oil,1 tbsp (14 ml),120.0,12.88,Oil,9.316770186335404,6
+Corn Oil,1 tbsp (15 ml),120.0,13.8,Oil,8.695652173913043,6
+Cottonseed Oil,1 tbsp (14 ml),123.0,12.88,Oil,9.549689440993788,6
+Flaxseed Oil,1 tbsp (14 ml),124.0,12.88,Oil,9.627329192546583,6
+Grape Seed Oil,1 tbsp (14 ml),124.0,12.88,Fruit,9.627329192546583,3
+Hazelnut Oil,1 tbsp (14 ml),124.0,12.88,Oil,9.627329192546583,6
+Linseed Oil,1 tbsp (14 ml),117.0,12.88,Oil,9.083850931677018,6
+Menhaden Oil,1 tbsp (14 ml),128.0,12.88,Oil,9.937888198757763,6
+Mustard Oil,1 tbsp (14 ml),124.0,12.88,Oil,9.627329192546583,6
+Oat Oil,1 tbsp (14 ml),124.0,12.88,Grain,9.627329192546583,4
+Olive Oil,1 tbsp (15 ml),120.0,13.8,Oil,8.695652173913043,6
+Palm Kernel Oil,1 tbsp (14 ml),123.0,12.88,Oil,9.549689440993788,6
+Palm Oil,1 tbsp (14 ml),123.0,12.88,Oil,9.549689440993788,6
+Peanut Oil,1 tbsp (14 ml),120.0,12.88,Oil,9.316770186335404,6
+Poppy Seed Oil,1 tbsp (14 ml),124.0,12.88,Oil,9.627329192546583,6
+Pumpkin Seed Oil,1 tbsp (14 ml),123.0,12.88,Oil,9.549689440993788,6
+Rice Bran Oil,1 tbsp (14 ml),124.0,12.88,Grain,9.627329192546583,4
+Safflower Oil,1 tbsp (14 ml),120.0,12.88,Oil,9.316770186335404,6
+Salmon Oil,1 tbsp (14 ml),128.0,12.88,Seafood,9.937888198757763,8
+Sesame Oil,1 tbsp (14 ml),124.0,12.88,Oil,9.627329192546583,6
+Shea Oil,1 tbsp (14 ml),124.0,12.88,Oil,9.627329192546583,6
+Soy Oil,1 tbsp (14 ml),123.0,12.88,Oil,9.549689440993788,6
+Sunflower Oil,1 tbsp (14 ml),124.0,12.88,Oil,9.627329192546583,6
+Tomato Seed Oil,1 tbsp (14 ml),124.0,12.88,Vegetable,9.627329192546583,10
+Vegetable Oil,1 tbsp (15 ml),120.0,13.8,Oil,8.695652173913043,6
+Walnut Oil,1 tbsp (14 ml),124.0,12.88,Oil,9.627329192546583,6
+Wheat Germ Oil,1 tbsp (14 ml),130.0,12.88,Grain,10.093167701863353,4
+Alphabet Soup,1 cup (248 g),62.0,248.0,Soup,0.25,9
+Bean Stew,1 cup (252 g),335.0,252.0,Soup,1.3293650793650793,9
+Beef Bouillon,1 cup (240 g),7.0,240.0,Meat,0.029166666666666667,5
+Beef Noodle Soup,1 cup (244 g),83.0,244.0,Meat,0.3401639344262295,5
+Beef Soup,1 cup (213 g),70.0,213.0,Meat,0.3286384976525822,5
+Bouillon,1 cup (244 g),39.0,244.0,Other,0.1598360655737705,7
+Broccoli Cheese Soup,1 can (303 g),264.0,303.0,Vegetable,0.8712871287128713,10
+Broccoli Soup,1 cup (237 g),206.0,237.0,Vegetable,0.869198312236287,10
+Cabbage Soup,1 cup (245 g),69.0,245.0,Soup,0.2816326530612245,9
+Carrot Ginger Soup,1 serving (381 g),95.0,381.0,Vegetable,0.24934383202099739,10
+Carrot Soup,1 serving (381 g),95.0,381.0,Vegetable,0.24934383202099739,10
+Chicken Bouillon,1 cup (241 g),10.0,241.0,Meat,0.04149377593360996,5
+Chicken Broth,1 cup (244 g),39.0,244.0,Meat,0.1598360655737705,5
+Chicken Gumbo Soup,1 cup (244 g),56.0,244.0,Meat,0.22950819672131148,5
+Chicken Noodle Soup,1 cup (248 g),62.0,248.0,Meat,0.25,5
+Chicken Stock,1 cup (244 g),39.0,244.0,Meat,0.1598360655737705,5
+Chicken Vegetable Soup,1 cup (248 g),77.0,248.0,Meat,0.31048387096774194,5
+Chicken with Rice Soup,1 cup (243 g),58.0,243.0,Meat,0.23868312757201646,5
+Cream of Asparagus Soup,1 cup (244 g),85.0,244.0,Dairy,0.3483606557377049,0
+Cream of Broccoli Soup,1 serving (310 g),140.0,310.0,Vegetable,0.45161290322580644,10
+Cream of Celery Soup,1 cup (248 g),92.0,248.0,Dairy,0.3709677419354839,0
+Cream of Chicken Soup,1 cup (244 g),117.0,244.0,Meat,0.47950819672131145,5
+Cream of Mushroom Soup,1 cup (248 g),97.0,248.0,Dairy,0.3911290322580645,0
+Cream of Onion Soup,1 cup (244 g),107.0,244.0,Vegetable,0.4385245901639344,10
+Cream of Potato Soup,1 cup (244 g),73.0,244.0,Dairy,0.29918032786885246,0
+Creamy Chicken Noodle Soup,1 cup (245 g),56.0,245.0,Meat,0.22857142857142856,5
+French Onion Soup,1 cup (243 g),56.0,243.0,Vegetable,0.23045267489711935,10
+Golden Mushroom Soup,1 cup (248 g),161.0,248.0,Soup,0.6491935483870968,9
+Goulash,1 serving (187 g),1887.0,187.0,Other,10.090909090909092,7
+Instant Ramen,1 package (85 g),371.0,85.0,Other,4.364705882352941,7
+Lentil Soup,1 cup (248 g),139.0,248.0,Soup,0.5604838709677419,9
+Lobster Bisque Soup,1 cup (248 g),248.0,248.0,Seafood,1.0,8
+Meatball Soup,1 cup (245 g),120.0,245.0,Soup,0.4897959183673469,9
+Minestrone,1 cup (241 g),82.0,241.0,Other,0.34024896265560167,7
+Mushroom Soup,1 cup (244 g),85.0,244.0,Soup,0.3483606557377049,9
+Noodle Soup,1 cup (244 g),83.0,244.0,Grain,0.3401639344262295,4
+Onion Soup,1 cup (243 g),56.0,243.0,Vegetable,0.23045267489711935,10
+Oxtail Soup,1 cup (244 g),68.0,244.0,Soup,0.2786885245901639,9
+Pea Soup,1 cup (253 g),190.0,253.0,Soup,0.7509881422924901,9
+Potato Soup,1 serving (240 g),192.0,240.0,Soup,0.8,9
+Pumpkin Soup,1 cup (245 g),71.0,245.0,Soup,0.2897959183673469,9
+Ramen,1 package (85 g),371.0,85.0,Other,4.364705882352941,7
+Scotch Broth,1 cup (241 g),80.0,241.0,Soup,0.33195020746887965,9
+Succotash,1 cup (192 g),221.0,192.0,Other,1.1510416666666667,7
+Thai Soup,1 cup (245 g),147.0,245.0,Soup,0.6,9
+Tomato Rice Soup,1 cup (247 g),116.0,247.0,Vegetable,0.46963562753036436,10
+Tomato Soup,1 cup (248 g),74.0,248.0,Vegetable,0.29838709677419356,10
+Vegetable Beef Soup,1 cup (244 g),76.0,244.0,Meat,0.3114754098360656,5
+Vegetable Broth,1 cup (235 g),12.0,235.0,Soup,0.05106382978723404,9
+Vegetable Soup,1 cup (241 g),67.0,241.0,Soup,0.27800829875518673,9
+Vegetable Stock,1 cup (235 g),12.0,235.0,Other,0.05106382978723404,7
+Wedding Soup,1 cup (245 g),130.0,245.0,Soup,0.5306122448979592,9
+Baskin-Robbins,1 scoop (71 g),170.0,71.0,Other,2.3943661971830985,7
+Ben and Jerry’s,1 scoop (92 g),210.0,92.0,Other,2.282608695652174,7
+Butter Pecan Ice Cream,1 scoop (113 g),280.0,113.0,Dairy,2.47787610619469,0
+Carvel,1 cup (212 g),449.0,212.0,Other,2.1179245283018866,7
+Chocolate Chip Ice Cream,1 scoop (72 g),155.0,72.0,Dairy,2.1527777777777777,0
+Chocolate Ice Cream,1 scoop (72 g),156.0,72.0,Dairy,2.1666666666666665,0
+Ciao Bella,1 cup (220 g),240.0,220.0,Other,1.0909090909090908,7
+Coffee Ice Cream,1 scoop (72 g),170.0,72.0,Dairy,2.361111111111111,0
+Cold Stone Creamery,1 scoop (142 g),329.0,142.0,Dairy,2.316901408450704,0
+Cookie Dough Ice Cream,1/2 cup (65 g),130.0,65.0,Dairy,2.0,0
+Crunchie McFlurry,1 mcflurry (183 g),318.0,183.0,Other,1.7377049180327868,7
+Dairy Milk McFlurry,1 mcflurry (183 g),340.0,183.0,Dairy,1.8579234972677596,0
+Dippin Dots,1 cup (170 g),381.0,170.0,Other,2.2411764705882353,7
+Double Rainbow,1 scoop (72 g),185.0,72.0,Other,2.5694444444444446,7
+Drumsticks,1 cone (141 g),360.0,141.0,Other,2.5531914893617023,7
+French Vanilla Ice Cream,1 scoop (72 g),145.0,72.0,Dairy,2.013888888888889,0
+Friendly’s,1 scoop (66 g),140.0,66.0,Other,2.121212121212121,7
+Healthy Choice,1 bar (64 g),80.0,64.0,Other,1.25,7
+Hot Fudge Sundae,1 sundae (179 g),333.0,179.0,Other,1.8603351955307263,7
+Ice Cream Sandwich,1 bar (112 g),265.0,112.0,Dairy,2.3660714285714284,0
+Ice Cream Sundae,1 sundae (178 g),253.0,178.0,Dairy,1.4213483146067416,0
+Ice Milk,1 scoop (103 g),164.0,103.0,Dairy,1.5922330097087378,0
+Magnolia,1 scoop (72 g),166.0,72.0,Other,2.3055555555555554,7
+Magnum,1 magnum (86 g),258.0,86.0,Other,3.0,7
+Magnum Almond,1 magnum (86 g),271.0,86.0,Other,3.1511627906976742,7
+Magnum Double Caramel,1 magnum (86 g),305.0,86.0,Other,3.546511627906977,7
+Magnum Double Chocolate,1 magnum (86 g),327.0,86.0,Other,3.802325581395349,7
+Magnum Gold,1 magnum (85 g),290.0,85.0,Other,3.411764705882353,7
+Magnum White,1 magnum (86 g),255.0,86.0,Other,2.9651162790697674,7
+McFlurry,1 mcflurry (134 g),205.0,134.0,Other,1.5298507462686568,7
+McFlurry Oreo,1 mcflurry (183 g),340.0,183.0,Other,1.8579234972677596,7
+Mini Milk,1 mini milk (25 g),30.0,25.0,Dairy,1.2,0
+Mint Chocolate Chip Ice Cream,1 scoop (72 g),172.0,72.0,Dairy,2.388888888888889,0
+Rocky Road Ice Cream,1 scoop (113 g),290.0,113.0,Dairy,2.566371681415929,0
+Schwan’s,1 scoop (72 g),177.0,72.0,Other,2.4583333333333335,7
+Smarties McFlurry,1 mcflurry (202 g),400.0,202.0,Other,1.9801980198019802,7
+Snickers Ice Cream,1 bar (50 g),180.0,50.0,Dairy,3.6,0
+Soft Serve,1 cup (86 g),191.0,86.0,Other,2.2209302325581395,7
+Solero,1 solero (75 g),75.0,75.0,Other,1.0,7
+Strawberry Ice Cream,1 scoop (72 g),170.0,72.0,Fruit,2.361111111111111,3
+Strawberry Sundae,1 sundae (178 g),281.0,178.0,Fruit,1.5786516853932584,3
+Sundae,1 scoop (72 g),155.0,72.0,Other,2.1527777777777777,7
+Turkey Hill,1 sandwich (70 g),190.0,70.0,Other,2.7142857142857144,7
+Vanilla Cone,1 cone (142 g),230.0,142.0,Other,1.619718309859155,7
+Vanilla Ice Cream,1 scoop (72 g),145.0,72.0,Dairy,2.013888888888889,0
+Cannelloni,2 oz. (56 g),82.0,56.0,Other,1.4642857142857142,7
+Capellini,2 oz. (56 g),198.0,56.0,Other,3.5357142857142856,7
+Cappelletti,2 oz. (56 g),92.0,56.0,Other,1.6428571428571428,7
+Cellophane Noodles,1 cup (140 g),491.0,140.0,Grain,3.507142857142857,4
+Cheese Tortellini,1 cup (113 g),329.0,113.0,Dairy,2.911504424778761,0
+Dampfnudel,1 dampfnudel (85 g),233.0,85.0,Other,2.7411764705882353,7
+Dumpling Dough,2 oz. (56 g),55.0,56.0,Other,0.9821428571428571,7
+Durum Wheat Semolina,2 oz. (56 g),222.0,56.0,Grain,3.9642857142857144,4
+Egg Noodles,1 cup (38 g),146.0,38.0,Grain,3.8421052631578947,4
+Farfalle,2 oz. (56 g),200.0,56.0,Other,3.5714285714285716,7
+Fettuccine,2 oz. (56 g),198.0,56.0,Other,3.5357142857142856,7
+Fusilli,2 oz. (56 g),197.0,56.0,Other,3.517857142857143,7
+Glass Noodles,2 oz. (56 g),108.0,56.0,Grain,1.9285714285714286,4
+Lasagne Sheets,1 sheet (21 g),57.0,21.0,Other,2.7142857142857144,7
+Linguine,2 oz. (56 g),200.0,56.0,Other,3.5714285714285716,7
+Low Carb Pasta,2 oz. (56 g),158.0,56.0,Grain,2.8214285714285716,4
+Macaroni,1 cup (114 g),422.0,114.0,Other,3.7017543859649122,7
+Manicotti,2 oz. (56 g),200.0,56.0,Other,3.5714285714285716,7
+Mostaccioli,2 oz. (56 g),103.0,56.0,Other,1.8392857142857142,7
+Orecchiette,2 oz. (56 g),207.0,56.0,Other,3.6964285714285716,7
+Orzo,2 oz. (56 g),200.0,56.0,Other,3.5714285714285716,7
+Penne,2 oz. (56 g),197.0,56.0,Other,3.517857142857143,7
+Penne Rigate,2 oz. (56 g),207.0,56.0,Other,3.6964285714285716,7
+Pierogi,3 pierogi (100 g),200.0,100.0,Dessert,2.0,1
+Ravioli,2 oz. (56 g),43.0,56.0,Other,0.7678571428571429,7
+Rigatoni,2 oz. (56 g),198.0,56.0,Other,3.5357142857142856,7
+Rotini,2 oz. (56 g),198.0,56.0,Other,3.5357142857142856,7
+Shells,1 cup (85 g),300.0,85.0,Other,3.5294117647058822,7
+Shirataki Noodles,2 oz. (56 g),10.0,56.0,Grain,0.17857142857142858,4
+Soy Noodles,2 oz. (56 g),121.0,56.0,Grain,2.1607142857142856,4
+Spaetzle,2 oz. (56 g),206.0,56.0,Other,3.6785714285714284,7
+Spaghetti,2 oz. (56 g),207.0,56.0,Other,3.6964285714285716,7
+Spinach Tortellini,1 cup (102 g),320.0,102.0,Vegetable,3.1372549019607843,10
+Spirelli,2 oz. (56 g),206.0,56.0,Other,3.6785714285714284,7
+Tagliatelle,2 oz. (56 g),207.0,56.0,Other,3.6964285714285716,7
+Tortellini,1 cup (113 g),329.0,113.0,Other,2.911504424778761,7
+Vermicelli,2 oz. (56 g),206.0,56.0,Other,3.6785714285714284,7
+Whole Grain Noodles,2 oz. (56 g),194.0,56.0,Grain,3.4642857142857144,4
+Whole Grain Spaghetti,2 oz. (56 g),197.0,56.0,Other,3.517857142857143,7
+Ziti,2 oz. (56 g),197.0,56.0,Other,3.517857142857143,7
+BBQ Chicken Pizza,1 slice (132 g),309.0,132.0,Meat,2.340909090909091,5
+BBQ Pizza,1 slice (140 g),314.0,140.0,Other,2.242857142857143,7
+Beef Pizza,1 slice (235 g),714.0,235.0,Meat,3.0382978723404257,5
+Bianca Pizza,1 slice (187 g),460.0,187.0,Other,2.4598930481283423,7
+Buffalo Chicken Pizza,1 slice (238 g),600.0,238.0,Meat,2.5210084033613445,5
+Calabrese Pizza,1 slice (108 g),254.0,108.0,Other,2.3518518518518516,7
+Calzone,1 calzone (364 g),841.0,364.0,Other,2.3104395604395602,7
+Capricciosa Pizza,1 slice (74 g),192.0,74.0,Other,2.5945945945945947,7
+Cheese Pizza,1 slice (63 g),168.0,63.0,Dairy,2.6666666666666665,0
+Chicken Pizza,1 slice (132 g),309.0,132.0,Meat,2.340909090909091,5
+Deep Dish Pizza,1 slice (118 g),313.0,118.0,Other,2.652542372881356,7
+Dominos Philly Cheese Steak Pizza,1 slice (159 g),356.0,159.0,Meat,2.238993710691824,5
+Four Cheese Pizza,1 slice (113 g),250.0,113.0,Dairy,2.2123893805309733,0
+Goat Cheese Pizza,1 slice (63 g),138.0,63.0,Dairy,2.1904761904761907,0
+Grilled Pizza,1 slice (124 g),280.0,124.0,Other,2.2580645161290325,7
+Hawaiian Pizza,1 slice (134 g),154.0,134.0,Other,1.1492537313432836,7
+Margherita Pizza,1 slice (63 g),173.0,63.0,Other,2.746031746031746,7
+Mozzarella Pizza,1 slice (62 g),154.0,62.0,Other,2.4838709677419355,7
+Mushroom Pizza,1 slice (288 g),611.0,288.0,Other,2.1215277777777777,7
+Napoli Pizza,1 slice (123 g),248.0,123.0,Other,2.016260162601626,7
+New York Style Pizza,1 slice (103 g),174.0,103.0,Other,1.6893203883495145,7
+Pepperoni Pizza,1 slice (71 g),181.0,71.0,Vegetable,2.5492957746478875,10
+Pizza Dough,2 oz. (57 g),130.0,57.0,Other,2.280701754385965,7
+Pizza Hut Stuffed Crust Pizza,1 slice (149 g),380.0,149.0,Fast Food,2.5503355704697985,2
+Pizza Hut Supreme Pizza,1 slice (123 g),305.0,123.0,Fast Food,2.4796747967479673,2
+Pizza Rolls,1 roll (14 g),35.0,14.0,Other,2.5,7
+Quattro Formaggi Pizza,1 slice (133 g),330.0,133.0,Other,2.481203007518797,7
+Red Pepper Pizza,1 slice (86 g),165.0,86.0,Vegetable,1.9186046511627908,10
+Salami Pizza,1 slice (71 g),181.0,71.0,Other,2.5492957746478875,7
+Sausage Pizza,1 slice (72 g),177.0,72.0,Meat,2.4583333333333335,5
+Seafood Pizza,1 slice (76 g),186.0,76.0,Other,2.4473684210526314,7
+Shrimp Pizza,1 slice (91 g),190.0,91.0,Seafood,2.087912087912088,8
+Sicilian Pizza,1 slice (133 g),321.0,133.0,Other,2.4135338345864663,7
+Spinach Feta Pizza,1 slice (62 g),150.0,62.0,Vegetable,2.4193548387096775,10
+Spinach Pizza,1 slice (62 g),145.0,62.0,Vegetable,2.338709677419355,10
+Stuffed Crust Pizza,1 slice (149 g),380.0,149.0,Other,2.5503355704697985,7
+Tarte Flambée,1 square (56 g),142.0,56.0,Other,2.5357142857142856,7
+Thin Crust Pizza,1 slice (60 g),157.0,60.0,Other,2.6166666666666667,7
+Tuna Pizza,1 slice (125 g),318.0,125.0,Seafood,2.544,8
+Vegetable Pizza,1 slice (156 g),399.0,156.0,Other,2.5576923076923075,7
+Vegetarian Pizza,1 slice (156 g),399.0,156.0,Other,2.5576923076923075,7
+Veggie Pizza,1 slice (114 g),263.0,114.0,Other,2.307017543859649,7
+White Pizza,1 slice (232 g),571.0,232.0,Other,2.461206896551724,7
+Acerola,1 acerola (4.8 g),1.0,8.0,Other,0.125,7
+Asian Pear,1 pear (178 g),75.0,178.0,Fruit,0.42134831460674155,3
+Avocado,1 avocado (200 g),320.0,200.0,Other,1.6,7
+Banana,1 banana (125 g),111.0,125.0,Fruit,0.888,3
+Breadfruit,1/4 breadfruit (96 g),99.0,96.0,Grain,1.03125,4
+Cantaloupe Melon,1 wedge (69 g),23.0,69.0,Fruit,0.3333333333333333,3
+Casaba Melon,1 wedge (125 g),35.0,125.0,Fruit,0.28,3
+Cherimoya,1 cherimoya (235 g),176.0,235.0,Other,0.7489361702127659,7
+Dragon Fruit,1 dragonfruit (200 g),120.0,200.0,Other,0.6,7
+Durian,1 durian (602 g),885.0,602.0,Other,1.4700996677740863,7
+Feijoa,1 feijoa (42 g),23.0,42.0,Other,0.5476190476190477,7
+Galia Melon,1 melon (130 g),30.0,130.0,Fruit,0.23076923076923078,3
+Grapefruit,1/2 grapefruit (123 g),52.0,123.0,Fruit,0.42276422764227645,3
+Guava,1 guava (55 g),37.0,55.0,Other,0.6727272727272727,7
+Honeydew,1 wedge (125 g),45.0,125.0,Other,0.36,7
+Jackfruit,1 cup (151 g),143.0,151.0,Other,0.9470198675496688,7
+Kiwi,1 kiwi (183 g),112.0,183.0,Other,0.6120218579234973,7
+Kumquat,1 kumquat (19 g),13.0,19.0,Other,0.6842105263157895,7
+Lychee,1 lychee (10 g),7.0,10.0,Other,0.7,7
+Mandarin Oranges,1 madarin orange (90 g),48.0,90.0,Fruit,0.5333333333333333,3
+Mango,1 mango (336 g),202.0,336.0,Other,0.6011904761904762,7
+Mangosteen,1 serving (80 g),58.0,80.0,Other,0.725,7
+Maracuya,1 maracuya (18 g),17.0,18.0,Other,0.9444444444444444,7
+Maraschino Cherries,1 cherry (5 g),8.0,5.0,Other,1.6,7
+Muskmelon,1 wedge (69 g),23.0,69.0,Fruit,0.3333333333333333,3
+Noni,1 oz. (28.4 g),15.0,4.0,Other,3.75,7
+Passion Fruit,1 passion fruit (18 g),17.0,18.0,Other,0.9444444444444444,7
+Pineapple,1 pineapple (905 g),453.0,905.0,Fruit,0.5005524861878453,3
+Pink Grapefruit,1/2 grapefruit (123 g),52.0,123.0,Fruit,0.42276422764227645,3
+Plantain,1 plantain (179 g),218.0,179.0,Other,1.217877094972067,7
+Pomegranate,1 pomegranate (282 g),234.0,282.0,Other,0.8297872340425532,7
+Pomelo,1 pomelo (609 g),231.0,609.0,Other,0.3793103448275862,7
+Rambutan,1 rambutan (9 g),7.0,9.0,Other,0.7777777777777778,7
+Sapodilla,1 sapodilla (170 g),141.0,170.0,Other,0.8294117647058824,7
+Soursop Fruit,1 soursop fruit (625 g),413.0,625.0,Other,0.6608,7
+Star Fruit,1 starfruit (91 g),28.0,91.0,Other,0.3076923076923077,7
+Tamarind,1 tamarind (2 g),5.0,2.0,Other,2.5,7
+Watermelon,1 wedge (286 g),86.0,286.0,Fruit,0.3006993006993007,3
+Arby’s Grand Turkey Club,1 sandwich (233 g),489.0,233.0,Other,2.0987124463519313,7
+Arby’s Reuben,1 sandwich (308 g),641.0,308.0,Other,2.081168831168831,7
+Arby’s Roast Beef Classic,1 burger (154 g),360.0,154.0,Meat,2.3376623376623376,5
+Arby’s Roast Beef Max,1 burger (154 g),360.0,154.0,Meat,2.3376623376623376,5
+BBQ Rib,1 rib (67 g),142.0,67.0,Other,2.1194029850746268,7
+Bean Burrito,1 burrito (190 g),380.0,190.0,Other,2.0,7
+Big N’ Tasty,1 sandwich (232 g),517.0,232.0,Other,2.228448275862069,7
+Bratwurst,1 piece (85 g),283.0,85.0,Other,3.3294117647058825,7
+Burger King Angry Whopper,1 burger (290 g),740.0,290.0,Meat,2.5517241379310347,5
+Burger King Double Whopper,1 burger (374 g),894.0,374.0,Meat,2.390374331550802,5
+Burger King Double Whopper with Cheese,1 sandwich (399 g),994.0,399.0,Meat,2.491228070175439,5
+Burger King Original Chicken Sandwich,1 sandwich (219 g),659.0,219.0,Meat,3.009132420091324,5
+Burger King Premium Alaskan Fish Sandwich,1 burger (228 g),591.0,228.0,Meat,2.5921052631578947,5
+Burger King Triple Whopper,1 burger (547 g),1471.0,547.0,Meat,2.6892138939670933,5
+Burger King Whopper,1 burger (291 g),672.0,291.0,Meat,2.3092783505154637,5
+Burger King Whopper Jr.,1 burger (148 g),346.0,148.0,Meat,2.3378378378378377,5
+Burger King Whopper with Cheese,1 burger (315 g),759.0,315.0,Meat,2.4095238095238094,5
+Cheeseburger,1 burger (156 g),410.0,156.0,Meat,2.628205128205128,5
+Chicken Breast,1 piece (71 g),116.0,71.0,Meat,1.6338028169014085,5
+Chicken Fajita,1 sandwich (222 g),326.0,222.0,Meat,1.4684684684684686,5
+Chicken McNuggets,1 nugget (16 g),48.0,16.0,Meat,3.0,5
+Chicken Nuggets,1 piece (20 g),59.0,20.0,Meat,2.95,5
+Chicken Pizziola,1 sandwich (320 g),451.0,320.0,Meat,1.409375,5
+Chicken Sandwich,1 sandwich (170 g),410.0,170.0,Meat,2.411764705882353,5
+Chicken Teriyaki Sandwich,1 sandwich (266 g),367.0,266.0,Meat,1.3796992481203008,5
+Chicken Wings,1 piece (29 g),94.0,29.0,Meat,3.2413793103448274,5
+Chop Suey,1 serving (340 g),585.0,340.0,Other,1.7205882352941178,7
+Curly Fries,1 serving (128 g),398.0,128.0,Other,3.109375,7
+Double Cheeseburger,1 burger (155 g),414.0,155.0,Meat,2.670967741935484,5
+Egg Roll,1 roll (80 g),200.0,80.0,Other,2.5,7
+Falafel,1 patty (17 g),57.0,17.0,Other,3.3529411764705883,7
+Filet-o-Fish,1 sandwich (142 g),400.0,142.0,Seafood,2.816901408450704,8
+Fish and Chips,1 serving (300 g),585.0,300.0,Seafood,1.95,8
+Fish Sandwich,1 sandwich (158 g),431.0,158.0,Seafood,2.7278481012658227,8
+French Fries,1 serving (71 g),222.0,71.0,Other,3.1267605633802815,7
+Grilled Chicken Salad,1 salad (305 g),268.0,305.0,Meat,0.8786885245901639,5
+Ham Sandwich,1 sandwich (146 g),352.0,146.0,Meat,2.410958904109589,5
+Hamburger,1 sandwich (110 g),279.0,110.0,Meat,2.536363636363636,5
+Hot Dog,1 hot dog (116 g),312.0,116.0,Meat,2.689655172413793,5
+Italian BMT,1 sandwich (224 g),410.0,224.0,Other,1.8303571428571428,7
+Lasagna,1 piece (130 g),172.0,130.0,Other,1.323076923076923,7
+McDonald’s Big Mac,1 burger (219 g),561.0,219.0,Fast Food,2.5616438356164384,2
+McDonald’s Cheeseburger,1 sandwich (114 g),300.0,114.0,Meat,2.6315789473684212,5
+McDonald’s Chicken Nuggets,1 nugget (16 g),48.0,16.0,Meat,3.0,5
+McDonald’s Double Cheeseburger,1 burger (155 g),437.0,155.0,Meat,2.8193548387096774,5
+McDonald’s Filet-o-Fish,1 sandwich (142 g),391.0,142.0,Seafood,2.7535211267605635,8
+McDonald’s McChicken,1 burger (143 g),359.0,143.0,Meat,2.5104895104895104,5
+McDonald’s McDouble,1 burger (160 g),403.0,160.0,Fast Food,2.51875,2
+McDonald’s McMuffi Egg,1 burger (129 g),290.0,129.0,Fast Food,2.248062015503876,2
+McDonald’s McRib,1 sandwich (170 g),451.0,170.0,Fast Food,2.652941176470588,2
+McDonald’s Mighty Wings,1 wing (31 g),95.0,31.0,Fast Food,3.064516129032258,2
+McRib,1 sandwich (170 g),451.0,170.0,Other,2.652941176470588,7
+Meatball Sandwich,1 sandwich (299 g),481.0,299.0,Other,1.608695652173913,7
+Nachos with Cheese,10 nachos (188 g),575.0,188.0,Dairy,3.0585106382978724,0
+Onion Rings,1 ring (6.5 g),25.0,5.0,Vegetable,5.0,10
+Poutine,1 serving (225 g),511.0,225.0,Other,2.2711111111111113,7
+Smoked Salmon,1 oz. (28.35 g),44.0,35.0,Seafood,1.2571428571428571,8
+Spicy Italian,1 sandwich (219 g),480.0,219.0,Other,2.191780821917808,7
+Subway Club Sandwich,1 sandwich (238 g),312.0,238.0,Fast Food,1.3109243697478992,2
+Tortilla Wrap,1 wrap (63 g),171.0,63.0,Other,2.7142857142857144,7
+Tuna,1 oz. (28.35 g),24.0,35.0,Seafood,0.6857142857142857,8
+Turkey,1 oz. (28.35 g),29.0,35.0,Other,0.8285714285714286,7
+Veggie Burger,1 burger (215 g),389.0,215.0,Meat,1.8093023255813954,5
+Veggie Delight,1 sandwich (166 g),229.0,166.0,Other,1.3795180722891567,7
+Veggie Patty,1 sandwich (247 g),963.0,247.0,Other,3.8987854251012144,7
+Wendy’s Baconator,1 burger (276 g),839.0,276.0,Meat,3.039855072463768,5
+Wendy’s Jr. Bacon Cheeseburger,1 burger (161 g),420.0,161.0,Meat,2.608695652173913,5
+Wendy’s Jr. Cheeseburger,1 burger (129 g),290.0,129.0,Meat,2.248062015503876,5
+Wendy’s Son of Baconator,1 burger (218 g),700.0,218.0,Meat,3.2110091743119265,5
+Whopper,1 burger (291 g),672.0,291.0,Other,2.3092783505154637,7
+Zinger,1 sandwich (202 g),517.0,202.0,Other,2.5594059405940595,7
+Zinger Burger,1 sandwich (202 g),517.0,202.0,Meat,2.5594059405940595,5
